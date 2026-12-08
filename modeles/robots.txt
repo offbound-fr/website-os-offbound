@@ -1,0 +1,35 @@
+# Modèle à adapter. Vérifie le nom actuel de chaque robot dans la documentation de son éditeur avant de publier.
+# Remplace https://www.monsite.fr par l'adresse officielle du site.
+
+# Tous les robots : le site est ouvert
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Robots des IA qui cherchent pour répondre à une question (pour être cité) : à autoriser
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Robots qui servent à entraîner les modèles : décision du client (Allow pour autoriser, Disallow pour refuser)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://www.monsite.fr/sitemap.xml

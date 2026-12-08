@@ -1,0 +1,22 @@
+# Nom de l'entreprise
+
+> Une ou deux phrases : ce que tu fais, pour qui, où, et le résultat. Même formulation que la section du haut de l'accueil.
+
+## Ce que nous faisons
+- Offre 1 : pour qui, ce que le client reçoit, prix de départ, délai.
+- Offre 2 : pour qui, ce que le client reçoit, prix de départ, délai.
+
+## Preuves
+- Un résultat chiffré réel, avec son contexte et sa date.
+- Un autre résultat chiffré réel.
+
+## Pages
+- [Accueil](https://www.monsite.fr/) : ce que nous faisons en une page.
+- [Offre 1](https://www.monsite.fr/offre-1) : une ligne qui décrit la page.
+- [Cas clients](https://www.monsite.fr/cas-clients) : les résultats mesurés.
+- [Questions fréquentes](https://www.monsite.fr/faq) : les réponses aux questions de nos clients.
+- [À propos](https://www.monsite.fr/a-propos) : qui nous sommes.
+- [Contact](https://www.monsite.fr/contact) : prendre rendez-vous.
+
+## Coordonnées
+- Nom, adresse, téléphone, e-mail : écrits exactement comme sur le site.
