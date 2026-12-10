@@ -20,6 +20,10 @@ Fichier produit : `mon-site/contenu/brief.md`
   11. Langue du site : français seul, ou aussi une autre langue.
 - Écris `brief.md` avec ces onze réponses, rien d'autre. Une ligne « source » à côté de chaque chiffre : qui l'a donné, quand.
 
+## Pour finir
+
+- Complète la partie « 1. L'entreprise » de `mon-site/CLAUDE.md` et montre-la au client.
+
 ## Validée quand
 
 - `brief.md` existe et contient les onze réponses.

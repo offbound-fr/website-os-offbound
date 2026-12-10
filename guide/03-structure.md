@@ -6,7 +6,7 @@ Fichiers produits : `mon-site/contenu/structure.md` et le projet Next.js dans `m
 
 - Ouvre `exemples/maquette/index.html` de ce dépôt dans le navigateur et montre-la au client. Clique sur « Voir les annotations » : chaque section explique son rôle. Demande-lui ce qu'il garde, ce qu'il change.
 - Écris `structure.md` : la liste des pages avec leur adresse, et pour chaque page l'ordre des sections.
-- Prépare le projet, avec l'accord du client : Next.js avec Tailwind dans `mon-site`, en pages statiques (export statique), une structure propre, une page d'accueil pour commencer. Pour tout ce qui touche au référencement (titres, sitemap, robots), lis la documentation de la version de Next.js installée dans `node_modules/next/dist/docs/` avant d'écrire du code : les conventions changent d'une version à l'autre.
+- Prépare le projet, avec l'accord du client : Next.js avec Tailwind dans `mon-site`. L'outil de création refuse un dossier déjà rempli : crée le projet dans un dossier temporaire, puis déplace-le dans `mon-site` sans toucher à `CLAUDE.md` ni à `contenu/`. Projet en pages statiques (export statique), une structure propre, une page d'accueil pour commencer. Pour tout ce qui touche au référencement (titres, sitemap, robots), lis la documentation de la version de Next.js installée dans `node_modules/next/dist/docs/` avant d'écrire du code : les conventions changent d'une version à l'autre.
 - Découpe chaque section de la maquette en composant simple : un composant = une section.
 
 ## La section du haut (le hero)
@@ -23,6 +23,10 @@ L'animation raconte la promesse, elle ne décore pas. Quatre secondes au plus, q
 ## Les autres sections de l'accueil
 
 Preuves (chiffres), offres (3 blocs maximum), méthode (3 ou 4 étapes), cas clients chiffrés, FAQ, bouton final, pied de page légal. L'ordre de la maquette est l'ordre à garder.
+
+## Pour finir
+
+- Complète la partie « 4. Les pages » de `mon-site/CLAUDE.md` et montre-la au client.
 
 ## Validée quand
 

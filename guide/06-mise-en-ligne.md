@@ -16,6 +16,10 @@ Le code sur GitHub, le site sur Cloudflare Pages (ou Vercel), l'adresse sur le n
 - Après la mise en ligne : déclare le site sur Google Search Console avec l'adresse officielle, envoie le `sitemap.xml`, demande l'indexation de l'accueil. Le client fait la validation de propriété dans son propre compte Google.
 - Explique la suite : chaque modification se fait en parlant à Claude dans le dossier `mon-site` ; il modifie, le client valide, le site se remet en ligne seul à chaque envoi sur GitHub.
 
+## Pour finir
+
+- Complète la partie « 8. Technique et mise en ligne » de `mon-site/CLAUDE.md` et montre-la au client.
+
 ## Validée quand
 
 - Le site répond sur l'adresse officielle en HTTPS. Montre l'adresse ouverte.

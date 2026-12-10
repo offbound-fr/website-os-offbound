@@ -23,6 +23,10 @@ Le texte fait vendre, le design le met en valeur. Pas une ligne de style avant q
 - Écris pour une personne, pas pour Google : phrases courtes, mots du client, zéro jargon. Les mots que les clients tapent (question 8 du brief) apparaissent naturellement dans les titres.
 - Pour chaque page, écris aussi : le titre de l'onglet (60 caractères maximum, avec le métier, la cible et la ville), la description (150 caractères environ), l'adresse de la page (`/audit-energetique-copropriete`, courte, sans accents).
 
+## Pour finir
+
+- Complète la partie « 5. Règles de contenu (vérifie qu'elles collent au client) » de `mon-site/CLAUDE.md` et montre-la au client.
+
 ## Validée quand
 
 - `pages.md` contient toutes les pages, avec titre d'onglet, description et adresse pour chacune.

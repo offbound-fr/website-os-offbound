@@ -10,14 +10,14 @@ Ouvre l'onglet Code de Claude Desktop et colle le contenu de `PROMPT-D-ENTREE.md
 
 | Dossier | Contenu |
 |---|---|
-| `guide/` | Les 7 étapes que Claude suit : brief, contenu, structure, design, SEO et GEO, mise en ligne, audit final. Chacune finit par un critère « Validée quand » |
+| `guide/` | Les 8 étapes que Claude suit : fondations (boîte à assets, inspirations, `CLAUDE.md` du site, skills design), brief, contenu, structure, design, SEO et GEO, mise en ligne, audit final. Chacune finit par un critère « Validée quand » |
 | `exemples/maquette/` | Un site vitrine fictif complet, en un seul fichier. Ouvre `index.html` et clique sur « Voir les annotations » : chaque section explique son rôle |
 | `modeles/` | `robots.txt`, `llms.txt`, données structurées, mentions légales : des modèles à adapter |
 | `AGENTS.md` | Le rôle et les règles de Claude |
 
 ## Les outils
 
-Peu, et choisis : Next.js avec Tailwind pour le site, GitHub pour le code, Cloudflare Pages (gratuit) ou Vercel (plan payant pour un site d'entreprise) pour l'hébergement, Google Search Console pour le suivi. Pour le design : le skill `frontend-design` et 21st.dev.
+Peu, et choisis : Next.js avec Tailwind pour le site, GitHub pour le code, Cloudflare Pages (gratuit) ou Vercel (plan payant pour un site d'entreprise) pour l'hébergement, Google Search Console pour le suivi. Pour le design : les skills `frontend-design`, UI UX Pro Max et Impeccable, et 21st.dev.
 
 ## Licence
 
