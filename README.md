@@ -17,7 +17,7 @@ Ouvre l'onglet Code de Claude Desktop et colle le contenu de `PROMPT-D-ENTREE.md
 
 ## Les outils
 
-Peu, et choisis : Next.js avec Tailwind pour le site, GitHub pour le code, Cloudflare Pages ou Vercel pour l'hébergement, Google Search Console pour le suivi. Pour le design : le skill `frontend-design` et 21st.dev.
+Peu, et choisis : Next.js avec Tailwind pour le site, GitHub pour le code, Cloudflare Pages (gratuit) ou Vercel (plan payant pour un site d'entreprise) pour l'hébergement, Google Search Console pour le suivi. Pour le design : le skill `frontend-design` et 21st.dev.
 
 ## Licence
 

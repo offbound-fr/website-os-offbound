@@ -1,10 +1,10 @@
 # Étape 6 - La mise en ligne
 
-Le code sur GitHub, le site sur Cloudflare Pages ou Vercel, l'adresse sur le nom de domaine du client. Tout est gratuit sauf le nom de domaine (une dizaine d'euros par an).
+Le code sur GitHub, le site sur Cloudflare Pages (ou Vercel), l'adresse sur le nom de domaine du client. Avec Cloudflare Pages, tout est gratuit sauf le nom de domaine (une dizaine d'euros par an).
 
 ## Tu fais
 
-- Demande le choix : Cloudflare Pages ou Vercel. Les deux hébergent gratuitement un site statique. Vérifie les chemins de menu dans la documentation officielle du service choisi avant de guider le client.
+- Recommande Cloudflare Pages : son plan gratuit héberge un site statique, y compris pour une entreprise. Vercel marche aussi, mais son plan gratuit (Hobby) est réservé à un usage personnel ou non commercial : pour le site d'une entreprise, il faut le plan payant. Dis-le au client avant qu'il choisisse. Vérifie les chemins de menu dans la documentation officielle du service choisi avant de guider le client.
 - Avec l'accord du client, crée son dépôt GitHub : **privé**. Le site part dedans. Avant le premier envoi, cherche dans tout le dossier `mon-site` les motifs de clés (`api`, `token`, `secret`, `key=`, `.env`) : rien ne doit sortir. Vérifie que `.env*` est dans `.gitignore`.
 - Connecte le dépôt à l'hébergeur : commande de build `npm run build`, dossier publié `out` (export statique). Lance le déploiement. Le site répond sur l'adresse de test de l'hébergeur : ouvre-la et montre-la au client.
 - Le nom de domaine :
